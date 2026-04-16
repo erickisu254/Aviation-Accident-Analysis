@@ -45,26 +45,11 @@ The analysis utilizes aviation accident data from 1948 to 2023, with a primary f
 *   **Weather Impact on Aircraft Damage**: A comparison of VMC vs. IMC conditions showing the spike in "Destroyed" status during instrument conditions.
 *   **Manufacturer Safety Comparison**: Rankings of top makes by casualty rate for both small and large aircraft segments.
 
-## Project Structure
-```text
-├── .gitignore                              # Git ignore rules
-├── requirements.txt                        # Python dependencies
-├── Aviation_Accidents_Cleaning.ipynb       # Data preprocessing and cleaning
-├── Aviation_Accidents_Data_Analysis.ipynb  # EDA and visualization
-├── data/
-│   ├── AviationData.csv                    # Raw dataset
-│   ├── AviationData_Cleaned.csv            # Processed dataset
-│   └── USState_Codes.csv                   # Supplemental location data
-├── presentation_content.md                 # Summary of findings
-└── README.md                               # Project documentation
-```
 
 ## How to Run
 1. Clone the repository.
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+2. Install dependencies.
+   1.	Ensure you have Python installed with pandas, numpy, matplotlib, and seaborn.
 3. Run `Aviation_Accidents_Cleaning.ipynb` to generate the cleaned dataset.
 4. Run `Aviation_Accidents_Data_Analysis.ipynb` to view the full analysis and visualizations.
 
